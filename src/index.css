@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary-blue: #1769E8;
+  --color-dark-navy: #102A43;
+  --color-light-bg: #F6F9FD;
+  --color-white: #FFFFFF;
+  --color-success-green: #18A66A;
+  --color-primary-text: #26364A;
+  --color-secondary-text: #64748B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--color-primary-text);
+    background-color: var(--color-white);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    @apply max-w-container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
